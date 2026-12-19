@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кадимали Ширинбеков — репетитор по математике · 1–11 класс, ОГЭ и ЕГЭ</title>
+  <meta name="description" content="Индивидуальные онлайн-занятия по математике для 1–11 классов от 800 ₽, подготовка к ОГЭ и ЕГЭ (база и профиль). Стаж 4 года, средний балл учеников на ОГЭ — 24 из 31. Первый пробный урок 60 минут бесплатно.">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <script>try{if(localStorage.getItem('km_theme_v2')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}</script>
+  <link rel="stylesheet" href="css/fonts.css?v=5">
+  <link rel="stylesheet" href="css/styles.css?v=6">
+  <link rel="stylesheet" href="css/landing.css?v=6">
+  <link rel="stylesheet" href="css/contact-dock.css?v=6">
+</head>
+<body id="tutor-home">
+  <!-- Архитектурный математически-зимний фон: координатные оси, параболы, геометрия и кристаллы -->
+  <div class="winter-math-backdrop" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Левый математический этюд: оси, парабола и геометрия -->
+      <g stroke="var(--backdrop-stroke)" stroke-width="1.2">
+        <line x1="64" y1="260" x2="310" y2="260" stroke-dasharray="4 6"/>
+        <line x1="168" y1="110" x2="168" y2="390" stroke-dasharray="4 6"/>
+        <path d="M84 352 Q168 124 268 352" stroke="var(--backdrop-emerald)" stroke-width="1.6"/>
+        <circle cx="168" cy="238" r="5"/>
+        <circle cx="230" cy="285" r="4" stroke="var(--backdrop-orange)"/>
+      </g>
+
+      <!-- Геометрическая окружность со вписанным треугольником внизу слева -->
+      <g stroke="var(--backdrop-emerald)" stroke-width="1.15">
+        <circle cx="142" cy="706" r="108"/>
+        <polygon points="142,598 54,756 236,742" stroke="var(--backdrop-stroke)"/>
+        <line x1="142" y1="598" x2="142" y2="752" stroke="var(--backdrop-orange)" stroke-dasharray="5 5"/>
+      </g>
+
+      <!-- Правый верхний зимний кристалл и синусоида -->
+      <g stroke="var(--backdrop-stroke)" stroke-width="1.2">
+        <path d="M1080 185 C1145 105, 1215 105, 1270 185 S1395 265, 1455 185" stroke="var(--backdrop-emerald)" stroke-width="1.5"/>
+        <path d="M1110 218 C1175 138, 1245 138, 1300 218 S1415 298, 1475 218" stroke="var(--backdrop-orange)" stroke-dasharray="5 7"/>
+      </g>
+
+      <!-- Крупная геометрическая снежинка справа -->
+      <g transform="translate(1312 630)" stroke="var(--backdrop-stroke)" stroke-width="1.3" stroke-linecap="round">
+        <line x1="0" y1="-92" x2="0" y2="92"/>
+        <line x1="-80" y1="-46" x2="80" y2="46"/>
+        <line x1="80" y1="-46" x2="-80" y2="46"/>
+        <polygon points="0,-34 29,-17 29,17 0,34 -29,17 -29,-17" stroke="var(--backdrop-emerald)"/>
+        <path d="M-14 -72 L0 -58 L14 -72 M-14 72 L0 58 L14 72" stroke="var(--backdrop-orange)"/>
+        <path d="M-66 -24 L-50 -29 L-56 -44 M66 24 L50 29 L56 44"/>
+        <path d="M66 -24 L50 -29 L56 -44 M-66 24 L-50 29 L-56 44"/>
+      </g>
+
+      <!-- Малый зимний кристалл вверху в центре-слева -->
+      <g transform="translate(530 132)" stroke="var(--backdrop-orange)" stroke-width="1.1" stroke-linecap="round">
+        <line x1="0" y1="-26" x2="0" y2="26"/>
+        <line x1="-22" y1="-13" x2="22" y2="13"/>
+        <line x1="22" y1="-13" x2="-22" y2="13"/>
+        <circle cx="0" cy="0" r="7" stroke="var(--backdrop-emerald)"/>
+      </g>
+
+      <!-- Тонкие математические символы -->
+      <g fill="var(--backdrop-stroke)" font-family="Georgia, serif" font-style="italic">
+        <text x="278" y="156" font-size="34">y = ax² + bx + c</text>
+        <text x="1146" y="420" font-size="48" fill="var(--backdrop-emerald)">∫</text>
+        <text x="1220" y="346" font-size="30" fill="var(--backdrop-orange)">π</text>
+        <text x="72" y="516" font-size="32">Δ</text>
+        <text x="1095" y="790" font-size="36">∞</text>
+        <text x="890" y="130" font-size="26" fill="var(--backdrop-emerald)">sin²α + cos²α = 1</text>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Мягкий декоративный снежный фон -->
+  <div class="winter-snow" aria-hidden="true">
+    <div class="winter-snow__layer winter-snow__layer--far"></div>
+    <div class="winter-snow__layer winter-snow__layer--near"></div>
+  </div>
+
+  <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+
+  <!-- Верхняя зимняя изумрудная строка -->
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <span class="top-bar__season">
+        <span class="top-bar__lights" aria-hidden="true">
+          <span class="top-bar__light top-bar__light--orange"></span>
+          <span class="top-bar__light top-bar__light--snow"></span>
+          <span class="top-bar__light top-bar__light--mint"></span>
+        </span>
+        <svg class="icon top-bar__snow" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-snowflake"></use></svg>
+        <span>Запись на январь открыта · онлайн 1 на 1 для 1–11 классов</span>
+      </span>
+      <span>Пробное занятие 60 мин — бесплатно · <a href="https://t.me/Kadimalishka" target="_blank" rel="noopener">@Kadimalishka</a></span>
+    </div>
+  </div>
+
+  <!-- Всегда видимая липкая шапка с переключателем темы -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#top" aria-label="Кадимали — репетитор по математике">
+        <span class="brand-mark__name">Кадимали</span>
+        <span class="brand-mark__tag">математика</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#route">Программа</a>
+        <a href="#how">Как проходит</a>
+        <a href="#materials">Материалы</a>
+        <a href="#about">Обо мне</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#pricing">Цены</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Включить светлую тему" title="Включить светлую тему" aria-pressed="true">
+          <svg class="icon theme-toggle__moon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-moon"></use></svg>
+          <svg class="icon theme-toggle__sun" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-sun"></use></svg>
+        </button>
+        <a class="btn btn-primary btn-sm header-cta" href="#lead">Пробный урок</a>
+        <button type="button" class="burger-btn" data-burger aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="Мобильное меню">
+      <div class="mobile-drawer__head">
+        <span class="brand-mark__name" style="font-size:24px">Кадимали</span>
+        <button type="button" class="mobile-drawer__close" data-drawer-close aria-label="Закрыть меню">
+          <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-close"></use></svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer__nav" aria-label="Мобильная навигация">
+        <a href="#route">Маршрут по классам</a>
+        <a href="#how">Как проходит подготовка</a>
+        <a href="#materials">Примеры заданий ОГЭ</a>
+        <a href="#about">Обо мне и курсы</a>
+        <a href="#reviews">Отзывы с YouDo</a>
+        <a href="#pricing">Стоимость занятий</a>
+        <a href="#faq">Частые вопросы</a>
+        <a href="#lead">Записаться на пробное</a>
+      </nav>
+      <div class="mobile-drawer__foot">
+        <button type="button" class="btn btn-secondary btn-sm" data-theme-toggle aria-pressed="false">
+          <svg class="icon theme-toggle__moon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-moon"></use></svg>
+          <svg class="icon theme-toggle__sun" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-sun"></use></svg>
+          <span class="theme-toggle__text">Тёмная</span>
+        </button>
+        <a class="btn btn-primary btn-sm" href="https://t.me/Kadimalishka" target="_blank" rel="noopener">Написать в Telegram</a>
+        <a class="btn btn-secondary btn-sm" href="tel:+79825118784">+7 (982) 511-87-84</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. Hero с реальным портретом -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="hero-pill">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-snowflake"></use></svg>
+              <span>Онлайн 1 на 1 · ОГЭ · ЕГЭ · 1–11 класс</span>
+            </span>
+            <h1 class="hero-title">Математика <span>без зубрёжки</span> — от первых пробелов до высоких баллов</h1>
+            <p class="hero-lead">Индивидуальные занятия с учениками 1–11 классов от 800 ₽: выстраиваю понимание с нуля, готовлю к ОГЭ и ЕГЭ по актуальному банку ФИПИ и составляю индивидуальный план вместе с родителем.</p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#lead">
+                <span>Записаться на пробное</span>
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-right"></use></svg>
+              </a>
+              <a class="btn btn-secondary" href="https://t.me/Kadimalishka" target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-telegram"></use></svg>
+                <span>Написать в Telegram</span>
+              </a>
+            </div>
+            <p class="hero-trial-note"><strong>Пробное занятие 60 минут — бесплатно:</strong> диагностируем уровень, найдём пробелы и составим план подготовки.</p>
+
+            <div class="hero-metrics" aria-label="Ключевые показатели">
+              <div>
+                <div class="metric-item__val">4 года</div>
+                <div class="metric-item__label">стаж преподавания онлайн и в онлайн-школах</div>
+              </div>
+              <div>
+                <div class="metric-item__val metric-item__val--emerald">24 / 31</div>
+                <div class="metric-item__label">средний балл учеников на ОГЭ (уверенная «5»)</div>
+              </div>
+              <div>
+                <div class="metric-item__val">5.0 ★</div>
+                <div class="metric-item__label">рейтинг на YouDo по подтверждённым отзывам</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-photo-frame">
+              <span class="hero-photo-tag">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-snowflake"></use></svg>
+                <span>Запись на январь</span>
+              </span>
+              <img id="hero-visual-img" src="assets/photos/avatar-hero.jpg" alt="Кадимали Ширинбеков — репетитор по математике" fetchpriority="high">
+              <div class="hero-photo-caption">
+                <div>
+                  <p class="hero-photo-caption__name">Кадимали Ширинбеков</p>
+                  <p class="hero-photo-caption__sub">Финалист НТО и «Изумруд» · 5 профильных курсов</p>
+                </div>
+                <span class="hero-photo-badge">от 800 ₽</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Единая спокойная полоса форматов -->
+    <section class="formats-ribbon reveal" aria-label="Направления подготовки">
+      <div class="container">
+        <div class="formats-ribbon__grid">
+          <div class="format-item">
+            <div class="format-item__icon" aria-hidden="true"><svg class="icon"><use href="assets/icons/sprite.svg#icon-target"></use></svg></div>
+            <div>
+              <h2 class="format-item__title">ОГЭ · 9 класс</h2>
+              <p class="format-item__sub">1-я и 2-я часть по банку ФИПИ</p>
+            </div>
+          </div>
+          <div class="format-item">
+            <div class="format-item__icon" aria-hidden="true"><svg class="icon"><use href="assets/icons/sprite.svg#icon-chart"></use></svg></div>
+            <div>
+              <h2 class="format-item__title">ЕГЭ · 10–11 класс</h2>
+              <p class="format-item__sub">Базовый и профильный уровни</p>
+            </div>
+          </div>
+          <div class="format-item">
+            <div class="format-item__icon" aria-hidden="true"><svg class="icon"><use href="assets/icons/sprite.svg#icon-book"></use></svg></div>
+            <div>
+              <h2 class="format-item__title">1–8 класс</h2>
+              <p class="format-item__sub">От 800 ₽ · 1 на 1 и групповые занятия</p>
+            </div>
+          </div>
+          <div class="format-item">
+            <div class="format-item__icon" aria-hidden="true"><svg class="icon"><use href="assets/icons/sprite.svg#icon-clock"></use></svg></div>
+            <div>
+              <h2 class="format-item__title">60 минут онлайн</h2>
+              <p class="format-item__sub">Интерактивная доска и авторские листы</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Интерактивный конструктор маршрута по классам -->
+    <section class="section reveal" id="route">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker section-kicker--blue">Программа под ваш класс</p>
+          <h2 class="section-title">Выберите класс — покажу маршрут подготовки</h2>
+          <p class="section-desc">Нажмите на нужную ступень, чтобы увидеть ключевые темы первых недель, формат диагностики и стоимость урока.</p>
+        </div>
+
+        <div class="route-tabs" id="route-tabs" role="tablist" aria-label="Выбор класса"></div>
+        <div class="route-panel" id="route-panel" role="tabpanel">
+          <noscript>
+            <p>Занятия доступны для всех классов с 1 по 11: школьная программа 1–8 класс — от 800 ₽, 9–11 класс (ОГЭ, 10 класс, ЕГЭ база и профиль) — от 1 500 ₽ за 60 минут.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Как мы работаем — связанный маршрут вместо 5 шаблонных прямоугольников -->
+    <section class="section section--paper reveal" id="how">
+      <div class="container">
+        <div class="timeline-layout">
+          <div class="timeline-sticky">
+            <p class="section-kicker">Система без зубрёжки</p>
+            <h2 class="section-title">Как мы работаем</h2>
+            <p class="section-desc">Спокойная пошаговая система для любого класса и цели: сначала диагностика, затем индивидуальный план вместе с родителем и регулярный контроль результата.</p>
+            <div class="timeline-curve" aria-hidden="true">
+              <svg viewBox="0 0 340 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="12" y1="92" x2="328" y2="92" stroke="var(--border-strong)" stroke-dasharray="3 5"/>
+                <line x1="22" y1="14" x2="22" y2="98" stroke="var(--border-strong)" stroke-dasharray="3 5"/>
+                <path d="M26 84 C88 80, 128 64, 178 46 C228 28, 266 20, 316 14" stroke="var(--emerald)" stroke-width="2.6" stroke-linecap="round"/>
+                <circle cx="26" cy="84" r="5" fill="var(--accent)"/>
+                <circle cx="102" cy="68" r="5" fill="var(--emerald)"/>
+                <circle cx="178" cy="46" r="5" fill="var(--accent)"/>
+                <circle cx="248" cy="24" r="5" fill="var(--emerald)"/>
+                <circle cx="316" cy="14" r="6.5" fill="var(--orange-btn)"/>
+              </svg>
+              <p class="timeline-curve__cap">01 диагностика → 05 стабильный балл и отчёт</p>
+            </div>
+          </div>
+
+          <ol class="steps-track" id="steps-grid"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Авторские тренировочные материалы ОГЭ -->
+    <section class="section section--frost reveal" id="materials">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker section-kicker--orange">Живые материалы занятий</p>
+          <h2 class="section-title">Так выглядят мои тренировочные варианты и домашка</h2>
+          <p class="section-desc">Вместо разрозненных скриншотов ученик получает аккуратные авторские листы с заданиями ФИПИ, чертежами и полем под ответ. Нажмите на любой лист, чтобы рассмотреть крупнее.</p>
+        </div>
+        <div class="worksheets-grid" id="worksheets-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Обо мне + фотомозаика + шкала ОГЭ ФИПИ + пройденные курсы -->
+    <section class="section reveal" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media">
+            <div class="about-photo">
+              <img id="about-visual-img" src="assets/photos/avatar-about.jpg" alt="Кадимали Ширинбеков — частный преподаватель математики" loading="lazy">
+            </div>
+
+            <div class="about-subgallery">
+              <figure class="about-subphoto">
+                <img src="assets/photos/about-sweater.jpg" alt="Кадимали на конференции и образовательной встрече" loading="lazy">
+                <figcaption>Образовательные встречи и нетворкинг</figcaption>
+              </figure>
+              <figure class="about-subphoto">
+                <img src="assets/photos/about-event.jpg" alt="Кадимали на стартап-мероприятии" loading="lazy">
+                <figcaption>Вне уроков: стартапы и выступления</figcaption>
+              </figure>
+            </div>
+
+            <div class="oge-scale-card" aria-label="Шкала оценок ОГЭ по математике">
+              <div class="oge-scale-card__head">
+                <p class="oge-scale-card__title">Шкала ОГЭ · ФИПИ</p>
+                <span class="oge-scale-card__score">24 балла</span>
+              </div>
+              <div class="oge-bar-track" role="img" aria-label="Средний балл учеников 24 из 31, что выше порога оценки 5 (22 балла)">
+                <div class="oge-bar-grade5" title="Зона оценки «5» — от 22 до 31 балла"></div>
+                <div class="oge-bar-fill"></div>
+              </div>
+              <div class="oge-bar-legend">
+                <span>0</span>
+                <span>«4» от 15</span>
+                <span>«5» от 22</span>
+                <span>31 макс.</span>
+              </div>
+              <p style="margin:0;font-size:13.5px;color:rgba(247,250,252,0.78)">По официальной шкале ФИПИ оценка «5» начинается с 22 баллов. Средний результат моих учеников — 24 балла.</p>
+            </div>
+          </div>
+
+          <div>
+            <p class="section-kicker">Обо мне</p>
+            <h2 class="section-title">Кадимали Ширинбеков</h2>
+            <p class="section-desc">Объясняю математику спокойно и человеческим языком: ученик перестаёт бояться условий задач, начинает понимать логику решения и уверенно чувствует себя на контрольных и экзаменах.</p>
+
+            <ul class="about-list" id="about-credentials"></ul>
+
+            <!-- Пройденные курсы квалификации -->
+            <div class="courses-card" id="courses">
+              <div class="courses-card__head">
+                <h3 class="courses-card__title">Пройденные курсы</h3>
+                <span class="verified-pill">
+                  <svg class="icon" style="width:15px;height:15px" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-document"></use></svg>
+                  <span>Документы о прохождении есть</span>
+                </span>
+              </div>
+              <ul class="courses-list" id="courses-list"></ul>
+              <div class="courses-card__banner">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-award"></use></svg>
+                <span>Финалист перечневых олимпиад НТО (2 профиля) и «Изумруд»</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Отзывы -->
+    <section class="section section--frost reveal" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker section-kicker--blue">Только проверяемое</p>
+          <h2 class="section-title">Отзывы родителей, учеников и рейтинг</h2>
+          <p class="section-desc">Не публикую выдуманные отзывы — ниже проверенные отзывы и прямые ссылки на мои профили на YouDo и Авито, где оценки оставляют только после реальных занятий.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="reviews-list" id="reviews-list"></div>
+          <div class="youdo-stack">
+            <div class="youdo-score-card">
+              <div>
+                <span class="section-kicker" style="color:var(--orange)">Независимые площадки</span>
+                <div class="youdo-score-card__num">5.0</div>
+              </div>
+              <p style="margin:0;font-size:14.5px;color:rgba(247,250,252,0.78)">Высшая оценка на YouDo и подтверждённые отзывы на Авито после состоявшихся занятий.</p>
+            </div>
+            <a class="youdo-link-card" href="https://youdo.com/u12889921" target="_blank" rel="noopener">
+              <div>
+                <div style="font-size:12.5px;color:var(--text-muted)">Профиль и отзывы на YouDo</div>
+                <strong style="font-size:16px;color:var(--accent)">youdo.com/u12889921</strong>
+              </div>
+              <svg class="icon" style="color:var(--accent)" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-external"></use></svg>
+            </a>
+            <a class="youdo-link-card" href="https://www.avito.ru/moskva/predlozheniya_uslug/repetitor_po_matematike_8451680686" target="_blank" rel="noopener">
+              <div>
+                <div style="font-size:12.5px;color:var(--text-muted)">Объявление и отзывы на Авито</div>
+                <strong style="font-size:16px;color:var(--emerald)">Смотреть на Авито</strong>
+              </div>
+              <svg class="icon" style="color:var(--emerald)" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-external"></use></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Стоимость занятий -->
+    <section class="section reveal" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Прозрачные условия</p>
+          <h2 class="section-title">Стоимость занятий</h2>
+          <p class="section-desc">Длительность урока — полноценные 60 минут. Программа охватывает каждый класс с 1 по 11, включая 10 класс, а для 1–8 классов доступен также формат групповых занятий.</p>
+        </div>
+
+        <div class="pricing-grid" id="pricing-grid"></div>
+
+        <div class="trial-banner">
+          <div class="trial-banner__content">
+            <span class="trial-banner__icon" aria-hidden="true"><svg class="icon"><use href="assets/icons/sprite.svg#icon-snowflake"></use></svg></span>
+            <p class="trial-banner__text"><strong>Запись на январь открыта · первое пробное занятие 60 минут бесплатно:</strong> знакомимся, определяем пробелы и вместе с родителем составляем личный план.</p>
+          </div>
+          <a class="btn btn-primary btn-sm" href="#lead">Забронировать пробное</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Частые вопросы -->
+    <section class="section section--paper reveal" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker section-kicker--blue">Ответы заранее</p>
+          <h2 class="section-title">Частые вопросы родителей и учеников</h2>
+        </div>
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- 9. Запись и контакты -->
+    <section class="section reveal" id="lead">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker section-kicker--orange">Первый шаг</p>
+          <h2 class="section-title">Записаться на бесплатное пробное занятие</h2>
+          <p class="section-desc">Оставьте контакты или напишите сразу в Telegram — подберём удобное окно на январь и ближайшую неделю.</p>
+        </div>
+
+        <div class="lead-grid">
+          <div class="lead-card" id="lead-card">
+            <form class="lead-form" id="lead-form" data-legal-version="draft" novalidate>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="lead-name">Как к вам обращаться *</label>
+                  <input class="input" id="lead-name" name="name" type="text" autocomplete="name" placeholder="Имя родителя или ученика">
+                  <span class="field-error" data-error-for="lead-name"></span>
+                </div>
+                <div class="field">
+                  <label for="lead-contact">Телефон или Telegram *</label>
+                  <input class="input" id="lead-contact" name="contact" type="text" placeholder="+7 999 123-45-67 или @username">
+                  <span class="field-error" data-error-for="lead-contact"></span>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="lead-grade">Класс ученика</label>
+                  <select class="select" id="lead-grade" name="grade">
+                    <option value="1–4 класс">1–4 класс</option>
+                    <option value="5–8 класс">5–8 класс</option>
+                    <option value="9 класс (ОГЭ)" selected>9 класс (ОГЭ)</option>
+                    <option value="10 класс">10 класс</option>
+                    <option value="11 класс (ЕГЭ)">11 класс (ЕГЭ)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="lead-goal">Цель занятий</label>
+                  <select class="select" id="lead-goal" name="goal">
+                    <option value="Подтянуть школьную программу">Подтянуть школьную программу</option>
+                    <option value="Групповые занятия (1–8 класс)">Групповые занятия (1–8 класс)</option>
+                    <option value="Подготовка к ОГЭ" selected>Подготовка к ОГЭ</option>
+                    <option value="Подготовка к ЕГЭ заранее">Подготовка к ЕГЭ заранее (10 класс)</option>
+                    <option value="ЕГЭ — база">ЕГЭ — база</option>
+                    <option value="ЕГЭ — профиль">ЕГЭ — профиль</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="lead-comment">Комментарий · необязательно</label>
+                <textarea class="textarea" id="lead-comment" name="comment" placeholder="Например: есть пробелы по геометрии с 7 класса, хотим уверенную «4» или «5» на ОГЭ"></textarea>
+              </div>
+
+              <label class="checkbox-row">
+                <input type="checkbox" id="lead-consent" name="data_consent">
+                <span>Подтверждаю, что мне исполнилось 18 лет (или я родитель/законный представитель), и даю <a href="consent.html" target="_blank" rel="noopener">согласие на обработку персональных данных</a> *</span>
+              </label>
+              <span class="field-error" data-error-for="lead-consent"></span>
+
+              <label class="checkbox-row">
+                <input type="checkbox" id="lead-offer" name="offer_accepted">
+                <span>Ознакомлен с <a href="offer.html" target="_blank" rel="noopener">условиями индивидуальных занятий</a> *</span>
+              </label>
+              <span class="field-error" data-error-for="lead-offer"></span>
+
+              <p style="margin:0;font-size:12.5px;color:var(--text-muted)">Контакты нужны только для записи на урок, без спама и рассылок. Подробнее — в <a href="privacy.html" target="_blank" rel="noopener" style="text-decoration:underline;color:var(--accent)">Политике конфиденциальности</a>.</p>
+
+              <div class="lead-live" id="lead-live" aria-live="polite"></div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%">Записаться на бесплатное пробное</button>
+            </form>
+          </div>
+
+          <div class="contact-stack">
+            <a class="contact-tile" href="https://t.me/Kadimalishka" target="_blank" rel="noopener">
+              <div class="contact-tile__icon" aria-hidden="true"><svg class="icon"><use href="assets/icons/sprite.svg#icon-telegram"></use></svg></div>
+              <div>
+                <p class="contact-tile__label">Telegram · отвечаю быстрее всего</p>
+                <p class="contact-tile__val">@Kadimalishka</p>
+              </div>
+            </a>
+
+            <a class="contact-tile" href="tel:+79825118784">
+              <div class="contact-tile__icon" aria-hidden="true"><svg class="icon"><use href="assets/icons/sprite.svg#icon-phone"></use></svg></div>
+              <div>
+                <p class="contact-tile__label">Телефон</p>
+                <p class="contact-tile__val">+7 (982) 511-87-84</p>
+              </div>
+            </a>
+
+            <a class="contact-tile" href="https://youdo.com/u12889921" target="_blank" rel="noopener">
+              <div class="contact-tile__icon" aria-hidden="true"><svg class="icon"><use href="assets/icons/sprite.svg#icon-award"></use></svg></div>
+              <div>
+                <p class="contact-tile__label">Профиль с отзывами · рейтинг 5.0</p>
+                <p class="contact-tile__val">youdo.com/u12889921</p>
+              </div>
+            </a>
+
+            <a class="contact-tile" href="https://www.avito.ru/moskva/predlozheniya_uslug/repetitor_po_matematike_8451680686" target="_blank" rel="noopener">
+              <div class="contact-tile__icon" aria-hidden="true"><svg class="icon"><use href="assets/icons/sprite.svg#icon-shield"></use></svg></div>
+              <div>
+                <p class="contact-tile__label">Авито · объявление и отзывы</p>
+                <p class="contact-tile__val">Репетитор по математике</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox для просмотра авторских листов ОГЭ -->
+  <dialog class="sheet-lightbox" id="sheet-lightbox" aria-label="Просмотр авторского листа ОГЭ">
+    <div class="sheet-lightbox__shell">
+      <div class="sheet-lightbox__bar">
+        <div class="sheet-lightbox__meta">
+          <span class="sheet-lightbox__page" id="lb-page">Лист 1</span>
+          <p class="sheet-lightbox__title" id="lb-title">Тренировочный вариант ОГЭ</p>
+        </div>
+        <div class="sheet-lightbox__controls">
+          <button type="button" class="sheet-lightbox__btn" id="lb-prev" aria-label="Предыдущий лист">‹</button>
+          <button type="button" class="sheet-lightbox__btn" id="lb-next" aria-label="Следующий лист">›</button>
+          <button type="button" class="sheet-lightbox__btn" id="lb-close" aria-label="Закрыть просмотр">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-close"></use></svg>
+          </button>
+        </div>
+      </div>
+      <div class="sheet-lightbox__stage">
+        <img id="lb-img" src="assets/photos/worksheet-1.jpg" alt="Тренировочный вариант ОГЭ">
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Тёмный зимне-синий подвал (L <= 0.011 < 0.10 -> binc-made--white) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <p class="footer-brand">Кадимали</p>
+          <p class="footer-text">Частный репетитор по математике для учеников 1–11 классов. Онлайн-подготовка к ОГЭ и ЕГЭ без зубрёжки и стресса.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Разделы</h3>
+          <ul class="footer-links">
+            <li><a href="#route">Программа по классам</a></li>
+            <li><a href="#how">Как проходит подготовка</a></li>
+            <li><a href="#materials">Авторские материалы ОГЭ</a></li>
+            <li><a href="#about">Обо мне и пройденные курсы</a></li>
+            <li><a href="#pricing">Стоимость занятий</a></li>
+            <li><a href="#faq">Частые вопросы</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Связь</h3>
+          <ul class="footer-links">
+            <li><a href="https://t.me/Kadimalishka" target="_blank" rel="noopener">Telegram: @Kadimalishka</a></li>
+            <li><a href="tel:+79825118784">+7 (982) 511-87-84</a></li>
+            <li><a href="https://youdo.com/u12889921" target="_blank" rel="noopener">Профиль на YouDo (5.0)</a></li>
+            <li><a href="https://www.avito.ru/moskva/predlozheniya_uslug/repetitor_po_matematike_8451680686" target="_blank" rel="noopener">Объявление на Авито</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <p>Индивидуальные репетиторские занятия по математике; документы государственного образца об образовании не выдаются. Условия оплаты и переноса урока согласуются в Telegram до первой оплаты.</p>
+        <div class="footer-legal-links">
+          <a href="privacy.html">Политика конфиденциальности</a>
+          <a href="consent.html">Согласие на обработку ПДн</a>
+          <a href="offer.html">Условия занятий</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Кадимали Ширинбеков · Репетитор по математике</p>
+        <!-- Бинк: знак «Сделано вместе с Бинк», белый — для тёмного фона. https://b-inc.ru -->
+        <a class="binc-made binc-made--white" href="https://b-inc.ru/" target="_blank" rel="noopener"><span class="binc-made__muted">Сделано вместе&nbsp;с</span> <span class="binc-made__name">Бинк</span></a>
+        <style>
+        a.binc-made.binc-made--white,a.binc-made.binc-made--black{display:inline-flex;align-items:baseline;gap:.3em;padding:6px 0;margin:0;border:0;background:none;font:400 22px/1 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:0;text-transform:none;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+        a.binc-made.binc-made--white{color:#fff}
+        a.binc-made.binc-made--black{color:#0b0b0c}
+        a.binc-made .binc-made__muted{opacity:.72;transition:opacity .2s ease}
+        a.binc-made.binc-made--solid .binc-made__muted{opacity:1}
+        a.binc-made .binc-made__name{font-size:1.5em;font-weight:600;letter-spacing:-.015em;line-height:1;color:inherit}
+        a.binc-made:hover .binc-made__muted,a.binc-made:focus-visible .binc-made__muted{opacity:1}
+        a.binc-made:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:4px}
+        @media (prefers-reduced-motion:reduce){a.binc-made .binc-made__muted{transition:none}}
+        </style>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Плавающий док: кнопка «Наверх» со стрелкой ВВЕРХ + Telegram -->
+  <div class="contact-dock" id="contact-dock" aria-label="Быстрая связь и навигация">
+    <button type="button" class="dock-top-btn" id="back-to-top" aria-label="Наверх" hidden>
+      <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-arrow-up"></use></svg>
+    </button>
+    <a class="dock-tg-pill" href="https://t.me/Kadimalishka" target="_blank" rel="noopener" aria-label="Написать в Telegram" title="Написать в Telegram @Kadimalishka">
+      <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#icon-telegram"></use></svg>
+    </a>
+  </div>
+
+  <script src="js/api.js?v=9"></script>
+  <script src="js/app.js?v=7"></script>
+  <script src="js/tutor.js?v=7"></script>
+</body>
+</html>

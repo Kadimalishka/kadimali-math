@@ -1,0 +1,96 @@
+/*
+ * Страницы документов (privacy, consent, offer) со светлым подвалом и знаком Бинка.
+ */
+.legal-main {
+  padding-block: clamp(32px, 5vw, 60px) clamp(48px, 6vw, 80px);
+}
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.legal-article {
+  max-width: 820px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-xl);
+  padding: clamp(24px, 4vw, 48px);
+  box-shadow: var(--shadow-card);
+}
+
+.legal-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.legal-article h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 600;
+  line-height: 1.12;
+  margin: 0 0 10px;
+}
+
+.legal-date {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin: 0 0 26px;
+}
+
+.legal-article h2 {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 600;
+  margin: 26px 0 8px;
+  color: var(--accent);
+}
+
+.legal-article p,
+.legal-article li {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: var(--text-dark);
+}
+
+.legal-footer {
+  background: #EEF4FA;
+  color: #0D223B;
+  border-top: 1px solid #C9D9E8;
+  padding: 28px 0;
+  margin-top: auto;
+}
+
+.legal-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.legal-footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  font-size: 13px;
+  color: #425770;
+}
+
+.legal-footer__nav a {
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+}
